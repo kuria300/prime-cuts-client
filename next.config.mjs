@@ -7,7 +7,7 @@ const nextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
-  allowedDevOrigins: ['192.168.0.111'],
+  allowedDevOrigins: ['192.168.100.60'],
   devIndicators: false,
   turbopack: {
     rules: {

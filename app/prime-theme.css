@@ -1,0 +1,15 @@
+/* White + red theme. In app/globals.css add, right after `@import "tailwindcss";`:
+   @import "./prime-theme.css";                                                    */
+@theme inline {
+  --color-brand: #c62828;
+  --color-brand-dark: #9b1c1c;
+  --color-ink: #14161c;
+  --color-line: #ececec;
+  --color-gold: #f5a524;
+  --font-display: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+}
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background: #fff; color: var(--color-ink); }
+  ::selection { background: var(--color-brand); color: #fff; }
+}

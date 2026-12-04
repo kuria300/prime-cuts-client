@@ -1,4 +1,4 @@
-import { Clock3, Truck } from "lucide-react"
+import { Clock3, Truck } from "lucide-react";
 
 export function AnnouncementBanner() {
   return (
