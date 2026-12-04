@@ -1,4 +1,4 @@
-import TrackForm from "@/components/UI/track-form";
+import TrackForm from "@/components/UI/TrackForm";
 
 export const metadata = { title: "Track Order — Prime Cuts" };
 

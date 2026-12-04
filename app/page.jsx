@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { Truck, ShieldCheck, Leaf, Clock, Star, ArrowRight, Phone } from "lucide-react";
 import { getProducts, getCategories } from "@/lib/api";
-import Featured from "@/components/UI/featured";
+import Featured from "@/components/UI/Featured";
 import CategoryTile from "@/components/UI/CategoryTile";
 
 const PERKS = [

@@ -1,4 +1,4 @@
-import ContactForm from "@/components/UI/contact-form";
+import ContactForm from "@/components/UI/ContactForm";
 
 export const metadata = { title: "Contact — Prime Cuts" };
 

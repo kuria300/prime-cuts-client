@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { getProducts, getCategories } from "@/lib/api";
-import ProductCard from "@/components/UI/product-card";
+import ProductCard from "@/components/UI/ProductCard";
 
 export const metadata = { title: "All Products — Prime Cuts" };
 

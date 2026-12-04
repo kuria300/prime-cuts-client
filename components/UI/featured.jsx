@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import ProductCard from "@/components/UI/product-card";
+import ProductCard from "@/components/UI/ProductCard";
 
 const TABS = ["Best Sellers", "New Arrivals", "Hot Items"];
 
