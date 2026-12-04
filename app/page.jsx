@@ -2,8 +2,10 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { Truck, ShieldCheck, Leaf, Clock, Star, ArrowRight, Phone } from "lucide-react";
 import { getProducts, getCategories } from "@/lib/api";
-import Featured from "@/components/UI/Featured";
+import { AnnouncementBanner } from "@/components/UI/AnnouncementBanner";
+
 import CategoryTile from "@/components/UI/CategoryTile";
+import Featured from "@/components/UI/Featured";
 
 const PERKS = [
   [Truck, "Free CBD delivery", "On orders above KES 3,000 within Nairobi CBD."],
@@ -28,6 +30,7 @@ const bg = (url, shade) => ({ backgroundImage: `linear-gradient(90deg, rgba(0,0,
 export default function Home() {
   return (
     <main>
+      <AnnouncementBanner />
       <section className="-mt-24 flex min-h-[760px] items-center bg-brand-dark bg-cover bg-center text-white" style={bg("/images/hero.svg", 0.55)}>
         <div className="mx-auto w-full max-w-7xl px-6 pt-24">
           <small className="font-semibold tracking-[.2em]">FRESH HALAL MEAT · NAIROBI</small>
